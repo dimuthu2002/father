@@ -1,0 +1,14 @@
+{
+  "welcome": "Welcome to",
+  "appName": "Sri Lanka Travel App",
+  "chooseLanguage": "Choose Your Language",
+  "continue": "Continue to Login/Register",
+  "login": "Login",
+  "register": "Register",
+  "email": "Email",
+  "password": "Password",
+  "name": "Name",
+  "confirmPassword": "Confirm Password",
+  "toggleLogin": "Already have an account? Login",
+  "toggleRegister": "Don't have an account? Register"
+}
